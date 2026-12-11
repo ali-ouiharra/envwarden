@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envwarden"
+version = "0.1.0"
+description = "Zero-dependency CLI to sync .env.example and prevent API key leaks in Python projects."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "ali-ouiharra"}
+]
+keywords = ["security", "dotenv", "cli", "secrets", "devsecops", "ast"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+]
+
+[project.scripts]
+envwarden = "envwarden.cli:main"
+
+[project.urls]
+Homepage = "https://github.com"
+Issues = "https://github.com"
